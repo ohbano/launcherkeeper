@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Home Redirect</string>
+    <string name="service_description">Detects when the Android TV home screen opens and switches to the app you chose in Home Redirect. It only looks at which app is on screen and never reads screen content.</string>
+</resources>
